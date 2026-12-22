@@ -16,6 +16,10 @@ Version **1.0.2** is the current stable release. It includes the Teclib review c
 - Sensitive text export and restore over SSH/SFTP, with explicit confirmation and a restore-upload diagnostic.
 - A single WebFig action that tries WWW-SSL first and uses WWW only when the TLS endpoint is unavailable.
 
+## Roadmap
+
+The next major milestone is bulk MikroTik account lifecycle management for employee onboarding and offboarding. See [the project roadmap](docs/ROADMAP.md) for scope, safeguards, and the architecture decision still to be made.
+
 ### Interface screenshot
 
 ![Access, diagnostics, and backup actions](docs/screenshots/controls-1.0.0.jpg)
